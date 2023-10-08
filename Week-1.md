@@ -1,4 +1,21 @@
-# Time and Space Complexity
+# Setting up Your IDE
+[Download VS Code here!](https://code.visualstudio.com/learn/get-started/basics)
+
+## [Outline](https://code.visualstudio.com/learn/get-started/basics#_outline)
+* Download and install VS Code.
+* Create a new file.
+* See an overview of the user interface.
+* Install support for your favorite programming language.
+* Change your keyboard shortcuts and easily migrate from other editors using keymap extensions.
+* Customize your editor with themes.
+* Explore VS Code features in the Interactive Editor Playground.
+
+Other IDE you can use:
+1. [Atom](https://atom.en.softonic.com/)
+2. [Sublime Text](https://www.sublimetext.com/)
+3. [PyCharm](https://www.jetbrains.com/pycharm/)
+4. [Eclipse](https://www.eclipse.org/downloads/)
+# Time Complexity
 **What is Time Complexity?**
 We can solve a problem using different logic and different codes. Time complexity basically helps to judge different codes and also helps to decide which code is better. In an interview, an interviewer generally judges a code by its time complexity.
 
@@ -42,7 +59,7 @@ Here come the three rules, that we are going to follow while calculating the tim
 * We will avoid including the constant terms.
 * We will also avoid the lower values.
 
-## Other Notations:
+## Other Notations
 Apart from the widely used Big O notation, there are several other notations. Among them, the two most common are the Theta notation(θ) and the Omega notation(Ω). The differences are shown in the below table:<br>
 ![notations](https://takeuforward.org/wp-content/uploads/2023/01/Screenshot-2023-01-22-184041.png)<br>
 ![graph](https://hyperspec.ai/wp-content/uploads/2023/01/3D7CAC80-4CF0-452A-81D5-8540D3C6C8CB.png) <br>
@@ -59,3 +76,16 @@ Let’s understand this using the following example:<br>
 The variables a and b are used to store the inputs but c refers to the space we are using to solve the problem and c is the auxiliary space. Here the space complexity will be O(3).
 
 Similarly, if we use an array of size n, the space complexity will be O(N).
+
+***
+
+
+# Basic Syntax
+1. [C++](https://www.geeksforgeeks.org/cpp-basic-syntax/)
+2. [Java](https://www.tutorialspoint.com/java/java_basic_syntax.htm)
+3. [Python](https://www.tutorialspoint.com/python/python_basic_syntax.htm)
+
+### Videos to understand language syntax (Additional)
+* [C++](https://www.youtube.com/watch?v=ZzaPdXTrSb8&pp=ygUaYysrIHR1dG9yaWFsIGZvciBiZWdpbm5lcnM%3D)
+* [Java](https://www.youtube.com/watch?v=eIrMbAQSU34&pp=ygUbamF2YSB0dXRvcmlhbCBmb3IgYmVnaW5uZXJz)
+* [Python](https://www.youtube.com/watch?v=kqtD5dpn9C8&pp=ygUdcHl0aG9uIHR1dG9yaWFsIGZvciBiZWdpbm5lcnM%3D)
