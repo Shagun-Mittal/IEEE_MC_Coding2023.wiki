@@ -84,7 +84,7 @@ The range will be from the [3rd index to the last index]. The minimum element of
 Outer loop iteration 4:
 The range will be from the [4th index to the last index]. The minimum element of this range is 8(found using the inner loop).
 
-https://takeuforward.org/wp-content/uploads/2023/03/Screenshot-2023-03-13-225822.png <br>
+![img](https://takeuforward.org/wp-content/uploads/2023/03/Screenshot-2023-03-13-225822.png) <br>
 
 So, after 4 iterations(i.e. n-1 iterations where n = size of the array), the given array is sorted.
 
