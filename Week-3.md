@@ -7,18 +7,17 @@ In C language, the array has a fixed size meaning once the size is given to it, 
 
 ## Basic terminologies of array:
 <br>
-![img](https://lh3.googleusercontent.com/xqWisTnSm05gCYF24akBwy5hIjqxkDHZhmqdAqOy9N6b-HHxBmkhQgnVeGAk4zWbpa4XqY42LNWrSeQMqvu7SRypdvpBNRw_HfQLcLfWA5SC5LboIHg9D5mHNc--cNlPBYxnyt1C)
-<br>
+
 Array Index: In an array, elements are identified by their indexes. Array index starts from 0.
 Array element: Elements are items stored in an array and can be accessed by their index.
 Array Length: The length of an array is determined by the number of elements it can contain. 
 
 Arrays can be declared in various ways in different languages. For better illustration, below are some language-specific array declarations. <br>
-`# Python code <br>
-arr = [10, 20, 30]  # This array will store integer <br>
-arr2 = ['c', 'd', 'e']  # This array will store characters <br>
-arr3 = [28.5, 36.5, 40.2]  # This array will store floating elements <br>
-`
+`# Python code`  <br>
+`arr = [10, 20, 30]  # This array will store integer` <br>
+`arr2 = ['c', 'd', 'e']  # This array will store characters` <br>
+`arr3 = [28.5, 36.5, 40.2]  # This array will store floating elements` <br>
+
 
 ## Types of arrays: 
 There are majorly two types of arrays:
